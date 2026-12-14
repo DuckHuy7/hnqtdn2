@@ -1,0 +1,65 @@
+================================================================================
+MASTER BRAND BIBLE - HỒ SƠ ĐỊNH VỊ & QUY CHUẨN THƯƠNG HIỆU (PHIÊN BẢN ENTERPRISE)
+================================================================================
+
+PHẦN 1: THÔNG TIN DOANH NGHIỆP & HỆ SINH THÁI SẢN PHẨM
+--------------------------------------------------------------------------------
+- Tên thương hiệu: TechFlow Việt Nam (Công ty Cổ phần Công nghệ Tự động hóa TechFlow)
+- Slogan / Tagline: "Tự động hóa thông minh – Tăng trưởng bền vững"
+- Website chính thức: https://techflow.vn | Hotline: 1900 6868
+- Sứ mệnh: Giúp các doanh nghiệp vừa và nhỏ (SME) tại Việt Nam giải phóng 60% sức lao động thủ công bằng đội ngũ nhân sự AI Agent tự vận hành 24/7.
+- Danh mục giải pháp chủ lực:
+  1. TechFlow AI Sales & CSKH 24/7: Trợ lý AI tự động tư vấn, báo giá, xử lý từ chối và chốt đơn đồng bộ trên Zalo OA, Facebook Fanpage, Website trong vòng 3 giây.
+  2. TechFlow Auto-Ops (Vận hành tự động): Tự động hóa quy trình duyệt đơn hàng, đối soát công nợ, xuất hóa đơn điện tử và gửi báo cáo doanh thu tự động về Telegram/Email lúc 20:00 mỗi ngày.
+  3. TechFlow AI Marketing Studio: Hệ thống Multi-Agent tự động nghiên cứu thị trường, lên kế hoạch nội dung và sản xuất bài viết đa kênh.
+
+PHẦN 2: CHÂN DUNG KHÁCH HÀNG MỤC TIÊU (BUYER PERSONA)
+--------------------------------------------------------------------------------
+1. Nhóm khách hàng chính (Decision Makers):
+   - Chức danh: Chủ doanh nghiệp SME (quy mô 10 - 150 nhân sự), Founder/CEO, Giám đốc Vận hành (COO), Trưởng phòng Kinh doanh/Marketing.
+   - Độ tuổi: 27 – 48 tuổi, tập trung tại Hà Nội, TP.HCM, Đà Nẵng, Hải Phòng, Bình Dương.
+   - Thu nhập & Quy mô chi tiêu: Sẵn sàng đầu tư 5 – 30 triệu VNĐ/tháng cho phần mềm nếu chứng minh được ROI (tỷ suất hoàn vốn) rõ ràng trong 30 ngày.
+
+2. Nỗi đau sâu sắc (Deep Pain Points):
+   - "Chảy máu" khách hàng: Khách nhắn tin hỏi mua lúc 21h - 23h hoặc cuối tuần nhưng nhân viên trực page trả lời chậm 15-30 phút khiến khách sang đối thủ.
+   - Chi phí nhân sự phình to: Tuyển nhiều nhân viên nhập liệu, trực tin nhắn, tổng hợp Excel nhưng hiệu suất thấp, dễ sai sót và tỷ lệ nghỉ việc cao.
+   - Dữ liệu rời rạc: Thông tin khách hàng nằm rải rác ở Zalo cá nhân của sale, file Excel rời rạc, lãnh đạo không nắm được con số thực tế theo thời gian thực.
+
+3. Mong muốn cốt lõi (Core Desires):
+   - Hệ thống dễ sử dụng, triển khai nhanh, không cần tuyển thêm kỹ sư IT phức tạp.
+   - Kiểm soát toàn bộ hoạt động kinh doanh trên một màn hình duy nhất.
+   - Tăng tỷ lệ chốt đơn mà không phải tăng quỹ lương.
+
+PHẦN 3: GIỌNG VĂN & QUY TẮC NGÔN NGỮ (TONE OF VOICE & COPYWRITING RULES)
+--------------------------------------------------------------------------------
+- Tính cách thương hiệu: Chuyên gia thực chiến (Pragmatic Expert) – Thấu hiểu – Minh bạch – Hiện đại.
+- Tỷ lệ giọng văn: 50% Chuyên nghiệp & Logic + 30% Gần gũi, đồng cảm với nỗi khổ chủ doanh nghiệp + 20% Quyết đoán, thúc đẩy hành động.
+- Cấu trúc trình bày chuẩn:
+  + Câu mở đầu (Hook) BẮT BUỘC đánh thẳng vào một nỗi đau cụ thể hoặc một con số thống kê gây giật mình.
+  + Luôn chia nhỏ đoạn văn (tối đa 3 dòng/đoạn) để tối ưu trải nghiệm đọc trên điện thoại.
+  + Bắt buộc chèn ít nhất 01 Case Study thực tế hoặc số liệu đo lường được trong phần thân bài.
+- DANH SÁCH TỪ CẤM (BLACKLIST - QA SẼ ĐÁNH TRƯỢT NẾU VI PHẠM):
+  + Tuyệt đối KHÔNG dùng các từ sáo rỗng, thổi phồng: "số 1 vũ trụ", "thần thánh", "đột phá kỷ nguyên 4.0", "cách mạng hóa toàn diện", "siêu phẩm".
+  + Không dùng thuật ngữ kỹ thuật quá hàn lâm (như LLM, RAG, Token, Vector Database) khi nói chuyện với chủ doanh nghiệp; hãy gọi là "Trợ lý AI", "Bộ nhớ doanh nghiệp", "Quy trình tự động".
+
+PHẦN 4: BẰNG CHỨNG THỰC TẾ & LỢI THẾ CẠNH TRANH (PROOF & USP)
+--------------------------------------------------------------------------------
+- 3 Lợi thế độc nhất (USP):
+  1. Triển khai thần tốc trong 72 giờ (3 ngày làm việc) – Cắm là chạy (Plug & Play).
+  2. Tích hợp sâu 100% với hệ sinh thái Việt Nam: Zalo OA, Pancake, Haravan, Sapo, KiotViet, Google Sheets.
+  3. Cam kết hoàn tiền 100% trong 14 ngày đầu nếu không giảm tối thiểu 40% thời gian xử lý tác vụ thủ công.
+- Kho Case Study chuẩn để AI trích dẫn:
+  + Case Study 1 (Ngành Nha khoa / Thẩm mỹ): Chuỗi Nha khoa Tâm An (Hà Nội) tăng 38% tỷ lệ đặt lịch hẹn thành công nhờ TechFlow AI phản hồi tin nhắn khách hàng trong 3 giây suốt 24/7.
+  + Case Study 2 (Ngành Bán lẻ / Thương mại điện tử): Công ty Thời trang Mộc Lan giảm 3 nhân sự trực page ca đêm, tiết kiệm 28 triệu VNĐ/tháng chi phí lương nhưng doanh số online vẫn tăng 25%.
+  + Case Study 3 (Ngành Logistics / Phân phối): Doanh nghiệp phân phối vật tư Minh Phát rút ngắn thời gian tổng hợp đơn hàng và đối soát công nợ cuối ngày từ 3 tiếng xuống còn 5 phút tự động.
+
+PHẦN 5: QUY CHUẨN NHẬN DIỆN THỊ GIÁC & SEO (DÀNH CHO CREATIVE & GROWTH AGENT)
+--------------------------------------------------------------------------------
+- Bảng màu thương hiệu (Brand Color Palette):
+  + Màu chủ đạo (Primary): Xanh Navy Công Nghệ (#1E3A8A) – Thể hiện sự tin cậy, chuyên nghiệp.
+  + Màu nhấn (Accent): Xanh Dương Sáng (#2563EB) & Cam Năng Động (#F97316) – Dùng cho nút CTA và số liệu nổi bật.
+  + Màu nền (Background): Trắng tinh khôi (#FFFFFF) hoặc Xám nhạt hiện đại (#F8FAFC).
+- Phong cách hình ảnh (Visual Style):
+  + Hiện đại, tối giản (Minimalist Tech), ánh sáng tự nhiên, bối cảnh văn phòng doanh nghiệp Việt Nam năng động, giao diện Dashboard trực quan, sạch sẽ. Tránh hình ảnh robot viễn tưởng sáo rỗng.
+- Bộ từ khóa SEO cốt lõi:
+  + Tự động hóa doanh
